@@ -1,0 +1,60 @@
+
+.navbar {
+    display: flex;
+    justify-content: left;
+    padding: 20px;
+    
+}
+nav ul li{
+    display: inline-block;
+    margin-right: 20px;
+}
+
+
+.header {
+    background-color:peachpuff;
+    padding: 20px;
+    
+}
+
+.box1 {
+    background-color: brown;
+    padding: 10px;
+    text-align: left;
+}
+
+.button {
+    background-color: yellow;
+    color: brown;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.button:hover {
+    background-color: brown;
+    color: yellow;
+}
+
+.image{
+    display: flex;
+    width: 50%;
+    height: auto;
+}
+
+.about {
+    background-color: peru;
+    padding: 20px;
+    text-align: left;
+}
+
+.Menu {
+    background-color: rgb(114, 154, 254);
+    padding: 20px;
+    text-align: left;
+}
+
+.contact {
+    background-color: aquamarine;
+    padding: 20px;
+    text-align: left;
+}
